@@ -1,0 +1,9 @@
+2026-12-29 09:00:00 INFO Application started successfully
+2026-12-29 09:05:00 INFO User logged in
+2026-12-29 09:10:00 WARNING High memory usage detected
+2026-12-29 09:15:00 ERROR Database connection failed
+2026-12-29 09:20:00 INFO Database connection restored
+2026-12-29 09:25:00 ERROR Database connection failed
+2026-12-29 09:30:00 WARNING CPU usage is high
+2026-12-29 09:35:00 CRITICAL Application service stopped
+2026-12-29 09:40:00 INFO Application restarted
